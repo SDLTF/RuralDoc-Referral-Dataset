@@ -1,0 +1,44 @@
+{
+  "dataset_version": "0.3.0",
+  "database_sha256": "54b55d5cc7f37f48ec329b79e1f673242fb46d25688430ba9e32f3034781cd0f",
+  "policy": "以医生建议作为拟合标签依据；来源审核只是候选筛选，须另行核实内容与决策时点",
+  "active_records": 101305,
+  "channels": {
+    "问诊中的患者信息或其他发言": 4937,
+    "其他来源单独保存": 11878,
+    "病例报告待定位医生决策": 44840,
+    "医生回答候选": 34180,
+    "结构化转运事件事实": 5470
+  },
+  "speaker_roles": {
+    "患者": 10049,
+    "医生": 40442,
+    "病历": 45174,
+    "结构化病历字段": 5470,
+    "提问": 92,
+    "知识资料": 49,
+    "参考答案": 29
+  },
+  "doctor_role_by_source_kind": {
+    "knowledge": 3769,
+    "consultation": 34180,
+    "rewritten_consultation": 2432,
+    "mixed_qa": 53,
+    "synthetic": 8
+  },
+  "consultation_doctor_by_event_status": {
+    "建议或就医经历待核实": 10240,
+    "建议或计划": 14724,
+    "事件状态待核实": 4069,
+    "条件性建议": 5078,
+    "文中记载已发生": 46,
+    "否定或未实施": 12,
+    "转诊受阻": 10,
+    "拒绝转诊": 1
+  },
+  "patient_question_by_role": {
+    "患者": 2562
+  },
+  "frozen_records_modified": false,
+  "clinical_labels_created": 0
+}
